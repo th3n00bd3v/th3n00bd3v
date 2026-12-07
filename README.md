@@ -1,7 +1,17 @@
 # 👋 I’m @th3n00bd3v
 
 
-- Interests: QA (Manual/Automation Testing), Cyber Security (OSINT, Bug Bounty, Red Teaming)
-- Hobbies: Movies/TV Shows, Playing Guitar, Reading (Comics, Books and whatnot!)
-- Contact: [Email](iyer8798@gmail.com)
-- Active (mostly) on [TryHackMe](https://tryhackme.com/p/th3n00bd3v?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=0990ee7e0b4b&utm_source=copy&sharerId=68a17ea4e3db0dff8ff13b32)
+- Interests:
+  - QA: Manual/Automation
+  - Cyber Security: OSINT, Bug Bounty, Red Teaming
+  - Vibe-coding: Front-end applications
+- Hobbies:
+  - Movies/TV Shows
+  - Playing Guitar
+  - Reading: Comics, Books, Code (sometimes!)
+- Contact
+  - [Email](iyer8798@gmail.com)
+- Links
+  - [Bio](th3n00bd3v.github.io)
+- Achievements
+<img src="https://cdn-images.tryhackme.com/public-profile/th3n00bd3v/badge-dark-3cdb749deff0.png" alt="th3n00bd3v's TryHackMe badge." width="400">
