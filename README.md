@@ -5,13 +5,16 @@
   - QA: Manual/Automation
   - Cyber Security: OSINT, Bug Bounty, Red Teaming
   - Vibe-coding: Front-end applications
+ 
 - Hobbies:
   - Movies/TV Shows
   - Playing Guitar
   - Reading: Comics, Books, Code (sometimes!)
-- Contact
-  - [Email](iyer8798@gmail.com)
-- Links
-  - [Bio](th3n00bd3v.github.io)
+ 
+- Contact: [Email](iyer8798@gmail.com)
+
+- Links: [Bio](th3n00bd3v.github.io)
+
 - Achievements
-<script src="https://tryhackme.com/badge/t/8f7faba2dbc5006bf6eacad1b6f63a544d52c1391d43a9508617f450812a2859361a9ab3f3c0f04c185bc9469d3145b5?theme=dark"></script>
+  - TryHackMe Badge (static, looking into ways for making this dynamic)
+ <img src="https://cdn-images.tryhackme.com/public-profile/th3n00bd3v/badge-dark-3cdb749deff0.png" alt="th3n00bd3v's TryHackMe badge." width="400">
