@@ -10,8 +10,8 @@
 - Playing Guitar
 - Reading: Comics, Books, Code (sometimes!)
  
-### Contact: [Email](iyer8798@gmail.com)
-### Links: [Bio](th3n00bd3v.github.io)
+**Contact**: [Email](iyer8798@gmail.com)
+**Bio**: Click [here](th3n00bd3v.github.io)
 
 ### Achievements
   - TryHackMe Badge (static, looking into ways for making this dynamic)
