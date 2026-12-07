@@ -15,6 +15,6 @@
  <img src="https://cdn-images.tryhackme.com/public-profile/th3n00bd3v/badge-dark-3cdb749deff0.png" alt="th3n00bd3v's TryHackMe badge." width="400">
 
 
-**Contact**: [Email](iyer8798@gmail.com)
+**Contact**: [Email](mailto:iyer8798@gmail.com)
 </br>
-**Bio**: Click [here](th3n00bd3v.github.io)
+**Bio**: Click [here](https://th3n00bd3v.github.io)
