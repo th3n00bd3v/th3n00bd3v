@@ -11,6 +11,7 @@
 - Reading: Comics, Books, Code (sometimes!)
  
 **Contact**: [Email](iyer8798@gmail.com)
+</br>
 **Bio**: Click [here](th3n00bd3v.github.io)
 
 ### Achievements
